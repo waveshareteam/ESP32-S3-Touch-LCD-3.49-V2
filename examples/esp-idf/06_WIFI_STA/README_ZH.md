@@ -15,10 +15,9 @@
 
 编译前在 `components/esp_wifi_bsp/esp_wifi_bsp.c` 中填写网络名称和密码。
 
-激活 ESP-IDF 环境后，在本示例目录运行以下命令。
+工程已配置为 `esp32s3`。激活 ESP-IDF 环境后，在本示例目录运行以下命令。
 
 ```bash
-idf.py set-target esp32s3
 idf.py build flash monitor
 ```
 

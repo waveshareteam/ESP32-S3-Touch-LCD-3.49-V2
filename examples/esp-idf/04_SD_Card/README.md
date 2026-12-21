@@ -13,10 +13,9 @@ Write a counter to a microSD card and read it back.
 
 ## How to Run
 
-Run these commands in this example directory with ESP-IDF activated.
+With ESP-IDF activated, run this command in the example directory. The project already targets `esp32s3`.
 
 ```bash
-idf.py set-target esp32s3
 idf.py build flash monitor
 ```
 

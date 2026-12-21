@@ -15,7 +15,7 @@ Connect to a Wi-Fi network in station mode.
 
 Set the SSID and password in `06_WIFI_STA.ino` before building.
 
-Install the [Arduino-ESP32 version listed in the repository](../../../../README.md) and select **ESP32S3 Dev Module**. 
+Install the [Arduino-ESP32 version listed in the repository](../../../../README.md) and select **ESP32S3 Dev Module**.
 
 | Tools menu | Value |
 | --- | --- |

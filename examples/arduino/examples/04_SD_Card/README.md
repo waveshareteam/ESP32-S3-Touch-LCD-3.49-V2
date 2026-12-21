@@ -13,7 +13,7 @@ Write a counter to a microSD card and read it back.
 
 ## How to Run
 
-Install the [Arduino-ESP32 version listed in the repository](../../../../README.md) and select **ESP32S3 Dev Module**. 
+Install the [Arduino-ESP32 version listed in the repository](../../../../README.md) and select **ESP32S3 Dev Module**.
 
 | Tools menu | Value |
 | --- | --- |

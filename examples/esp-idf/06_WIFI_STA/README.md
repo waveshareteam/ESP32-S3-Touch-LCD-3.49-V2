@@ -15,10 +15,9 @@ Connect to a Wi-Fi network in station mode.
 
 Set the SSID and password in `components/esp_wifi_bsp/esp_wifi_bsp.c` before building.
 
-Run these commands in this example directory with ESP-IDF activated.
+With ESP-IDF activated, run this command in the example directory. The project already targets `esp32s3`.
 
 ```bash
-idf.py set-target esp32s3
 idf.py build flash monitor
 ```
 

@@ -6,7 +6,7 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| `ESP32-S3-Touch-LCD-3.49_FactoryOnly_20261118.bin` | 出厂固件，恢复开箱演示 |
+| [ESP32-S3-Touch-LCD-3.49_FactoryOnly_20261118.bin](ESP32-S3-Touch-LCD-3.49_FactoryOnly_20261118.bin) | 出厂固件，恢复开箱演示 |
 
 将合并镜像放在当前目录，从 `0x0` 烧录。整片擦除会清空 Flash，请先备份数据，再将下方的 `<PORT>` 替换为开发板串口。
 

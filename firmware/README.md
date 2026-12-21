@@ -6,7 +6,7 @@
 
 | File | Purpose |
 | --- | --- |
-| `ESP32-S3-Touch-LCD-3.49_FactoryOnly_20261118.bin` | Factory firmware, restores the out-of-box demo |
+| [ESP32-S3-Touch-LCD-3.49_FactoryOnly_20261118.bin](ESP32-S3-Touch-LCD-3.49_FactoryOnly_20261118.bin) | Factory firmware, restores the out-of-box demo |
 
 Place the merged image in this directory and flash it at `0x0`. Erasing flash removes all stored data. Back up your data and replace `<PORT>` with the serial port of the board.
 

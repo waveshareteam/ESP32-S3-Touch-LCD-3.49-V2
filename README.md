@@ -34,7 +34,7 @@ This repository contains ESP-IDF and Arduino examples, the factory demo and sche
 
 ## 📦 Quick Start
 
-To restore the out-of-box demo, download the file with `FactoryOnly` in its name from [firmware](firmware/) and follow the flashing instructions there. The [factory demo](examples/factory/) explains how to use the BOOT button to test touch, storage and audio.
+Build and flash the [ESP-IDF factory demo](examples/factory/) to test touch, storage and audio with the BOOT button. If you already have the merged `FactoryOnly` image, follow the [flashing instructions](firmware/).
 
 To try an individual example, follow its README or use a prebuilt package when available.
 

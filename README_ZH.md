@@ -34,7 +34,7 @@
 
 ## 📦 快速开始
 
-恢复开箱演示时，请在 [`firmware`](firmware/) 目录下载文件名带 `FactoryOnly` 的文件，按[烧录说明](firmware/README_ZH.md)操作。[出厂示例](examples/factory/README_ZH.md)介绍了如何用 BOOT 键测试触摸、存储卡和音频。
+按 [ESP-IDF 出厂示例](examples/factory/README_ZH.md)编译并烧录开箱演示，使用 BOOT 键测试触摸、存储卡和音频。已有 `FactoryOnly` 合并镜像时，可直接按[固件烧录说明](firmware/README_ZH.md)操作。
 
 体验单项功能时，可按下表示例说明自行编译。若已有预编译包，也可按以下步骤烧录。
 

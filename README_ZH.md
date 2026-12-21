@@ -34,7 +34,9 @@
 
 ## 📦 快速开始
 
-按 [ESP-IDF 出厂示例](examples/factory/README_ZH.md)编译并烧录开箱演示，使用 BOOT 键测试触摸、存储卡和音频。已有 `FactoryOnly` 合并镜像时，可直接按[固件烧录说明](firmware/README_ZH.md)操作。
+恢复 **V2** 出厂固件时，请按[烧录说明](firmware/README_ZH.md)使用文件名带 `FactoryOnly` 的合并镜像。文件名省略了版本标识，请勿用于 V1。
+
+如需编译触摸、存储卡和音频测试程序，请参阅 [ESP-IDF 出厂示例](examples/factory/README_ZH.md)。该示例与上述固件使用不同的分区布局。
 
 体验单项功能时，可按下表示例说明自行编译。若已有预编译包，也可按以下步骤烧录。
 
